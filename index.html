@@ -23,6 +23,10 @@ footer{background:var(--deep);color:#f8f8f1;padding:35px 0}.footer-inner{display
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero{padding:55px 0}.visual{min-height:360px}.section-head{display:block}.section-head p{margin-top:16px}.product-card{grid-template-columns:1fr}.product-art{min-height:300px}.benefit-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:25px}.about-stamp{min-height:160px}.cta-inner{align-items:flex-start;flex-direction:column}}
 @media(max-width:600px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}.navlinks.show{display:flex}.navlinks .nav-cta{text-align:center}.hero h1{letter-spacing:-3px}.hero p{font-size:15px}.visual{min-height:315px;padding:18px}.product-window{padding:16px}.floating-tag{right:8px;bottom:25px}.trust-inner{display:grid;grid-template-columns:1fr 1fr}.trust{padding:17px 0}section{padding:65px 0}.benefit-grid{grid-template-columns:1fr}.product-info h3{font-size:30px}.product-art{min-height:270px}.footer-inner{align-items:flex-start;flex-direction:column}}
 </style>
+
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./app-icon.svg">
+<meta name="theme-color" content="#101b18">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -74,4 +78,6 @@ function contact(){if(CONTACT_WHATSAPP){window.open('https://wa.me/'+CONTACT_WHA
 document.getElementById('contactBtn').addEventListener('click',contact);
 document.getElementById('productBtn').addEventListener('click',()=>{notify('Smart Business : tableau Excel de suivi des ventes et des bénéfices. Contactez-nous pour les modalités.');});
 </script>
+
+<script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {})); }</script>
 </body></html>
