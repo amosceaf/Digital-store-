@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Digital Store",
+  "short_name": "Digital Store",
+  "description": "Des outils numériques pratiques pour mieux organiser vos projets et votre activité.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f4ed",
+  "theme_color": "#101b18",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
